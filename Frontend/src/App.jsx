@@ -21,6 +21,8 @@ import Transfer from './components/Transfer';
 import RupeeFiBlog from './components/blog/RupeeFiBlog';
 import ScrollToTop from './components/scrollTotop';
 import TopBar from './components/TopBar.jsx';
+
+
 // NavbarWrapper component to conditionally render navbar
 const NavbarWrapper = ({ isAuthenticated, onLogout }) => {
   const location = useLocation();
