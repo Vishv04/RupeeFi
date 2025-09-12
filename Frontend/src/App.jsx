@@ -19,6 +19,8 @@ import ERupeeWallet from './components/wallet/ERupeeWallet';
 import BlockchainViewer from './components/BlockchainViewer';
 import Transfer from './components/Transfer';
 import ScrollToTop from './components/scrollTotop';
+
+
 import RupeeFiabout from './components/about/RupeeFiabout';
 // NavbarWrapper component to conditionally render navbar
 const NavbarWrapper = ({ isAuthenticated, onLogout }) => {
@@ -146,6 +148,7 @@ function App() {
       </Routes>
         </main>
         <Footer />
+        <TopBar />
         <ChatButton />
       </div>
     </Router>
